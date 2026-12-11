@@ -138,18 +138,4 @@
     });
     observer.observe(panel, { attributes: true, attributeFilter: ['style'] });
   });
-    var count = 5;
-    var closeBtn = document.getElementById('dl-ad-close');
-    var countdown = setInterval(function () {
-      count--;
-      if (count > 0) {
-        closeBtn.textContent = '닫기 (' + count + ')';
-      } else {
-        finish();
-      }
-    }, 1000);
-
-    closeBtn.addEventListener('click', finish);
-  };
-
 })();
